@@ -5,7 +5,7 @@ Welcome to the kanubucks wiki!
 ## 산출물
 
 ### 1. 시나리오
-- 시나리오 Flow Chart
+- [시나리오 Flow Chart](https://github.com/sjKang01401/kanubucks/wiki/%5B%EC%82%B0%EC%B6%9C%EB%AC%BC%5D-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-Flow-Chart)
 
 ### 2. 설계
 ### 3. 개발
